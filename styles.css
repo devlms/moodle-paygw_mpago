@@ -1,0 +1,21 @@
+/* Mercado Pago price page. Scoped to .paygw-mpago. */
+.paygw-mpago {
+    max-width: 32rem;
+}
+
+.paygw-mpago-what {
+    margin-bottom: .25rem;
+}
+
+.paygw-mpago-cost {
+    margin-bottom: 1.25rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.paygw-mpago-note {
+    max-width: 60ch;
+    margin-top: 1rem;
+    font-size: .875rem;
+}
