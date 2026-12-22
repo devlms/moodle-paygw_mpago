@@ -23,6 +23,8 @@ It works on its own, and also as a provider of the DevLMS payment hub, which off
 | Refunds from Moodle | Not yet. Refund from Mercado Pago; the learner stays enrolled until you remove them. |
 | Subscriptions | Not yet |
 
+![What the payer sees: the price and one button to Mercado Pago.](docs/screenshots/checkout.png)
+
 ## Set up
 
 1. Install the plugin in `payment/gateway/mpago` and finish the upgrade.
